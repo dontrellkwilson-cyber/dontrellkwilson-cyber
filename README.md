@@ -52,7 +52,9 @@
   - **[GlobalBiz Solutions Inc.Incident Response Plan Recommendations](https://github.com/dontrellkwilson-cyber/GlobalBiz-Solutions-Inc.-Incident-Response-Plan-Recommendations/blob/main/README.md)**
   - **[GlobalBiz Solutions Inc. Security Management Program Incident Review](https://github.com/dontrellkwilson-cyber/GlobalBiz-Solutions-Inc.-Security-Management-Program-Incident-Review/blob/main/README.md)**
 
-
+**` Cryptography `**
+ - **[Securing Email Communications (RSA 4096-bit & OpenSSL)]
+ - **Securing Sensitive Financial Data (AES-256-CBC, OpenSSL & SCP)
 
 <h2>👨🏽‍🎓Education:</h2>
 
