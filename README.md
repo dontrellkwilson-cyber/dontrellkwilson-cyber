@@ -98,4 +98,8 @@ These projects highlight work across enterprise infrastructure, security operati
 
 ## Education
 
-**[Western Governors University](https://github.com/user-attachments/files/26213282/WESTERN
+**[Western Governors University](https://www.wgu.edu/)**
+
+Bachelor of Science, Cybersecurity and Information Assurance
+
+Expected Graduation: December 2027
