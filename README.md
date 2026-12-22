@@ -53,8 +53,8 @@
   - **[GlobalBiz Solutions Inc. Security Management Program Incident Review](https://github.com/dontrellkwilson-cyber/GlobalBiz-Solutions-Inc.-Security-Management-Program-Incident-Review/blob/main/README.md)**
 
 **` Cryptography `**
- - **[Securing Email Communications (RSA 4096-bit & OpenSSL)]
- - **Securing Sensitive Financial Data (AES-256-CBC, OpenSSL & SCP)
+ - **[Securing Email Communications (RSA 4096-bit & OpenSSL)](https://github.com/dontrellkwilson-cyber/Securing-Email-Communications-with-RSA-4096/blob/main/README.md)**
+ - **[Securing Sensitive Financial Data (AES-256-CBC, OpenSSL & SCP)](
 
 <h2>👨🏽‍🎓Education:</h2>
 
