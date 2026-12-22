@@ -56,7 +56,7 @@
  - **[Securing Email Communications (RSA 4096-bit & OpenSSL)](https://github.com/dontrellkwilson-cyber/Securing-Email-Communications-with-RSA-4096/blob/main/README.md)**
  - **[Securing Sensitive Financial Data (AES-256-CBC, OpenSSL & SCP)](https://github.com/dontrellkwilson-cyber/Securing-Sensitive-Financial-Data-AES-256-CBC-OpenSSL-SCP/blob/main/README.md)**
  - **[Symmetric Cryptography with AES-256-CBC](https://github.com/dontrellkwilson-cyber/Symmetric-Cryptography-with-AES-256-CBC/blob/main/README.md)**
- - **[Asymmetric Cryptography with RSA-2048](
+ - **[Asymmetric Cryptography with RSA-2048](https://github.com/dontrellkwilson-cyber/Asymmetric-Cryptography-with-RSA-2048/edit/main/README.md)**
 
 <h2>👨🏽‍🎓Education:</h2>
 
